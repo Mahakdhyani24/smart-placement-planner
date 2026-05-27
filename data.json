@@ -1,0 +1,12 @@
+{
+  "users": {
+    "kunjtyagi@gmail.com": {"password": "123456", "name": "Kunj", "cgpa": 10.0},
+    "shivi123@gmail.com": {"password": "123456", "name": "shivi", "cgpa": 9.0},
+    "naman12@gmail.com": {"password": "123456", "name": "naman", "cgpa": 8.5}
+  },
+  "students": {
+    "kunjtyagi@gmail.com": {"name":"Kunj","email":"kunjtyagi@gmail.com","cgpa":10.0,"companies":[],"interviewRounds":[],"mockTests":[],"leetcodeProfile":null},
+    "shivi123@gmail.com": {"name":"shivi","email":"shivi123@gmail.com","cgpa":9.0,"companies":["google"],"interviewRounds":["HR"],"mockTests":["mock1"],"leetcodeProfile":null},
+    "naman12@gmail.com": {"name":"naman","email":"naman12@gmail.com","cgpa":8.5,"companies":["google"],"interviewRounds":["hr"],"mockTests":["mock1"],"leetcodeProfile":null}
+  }
+}
